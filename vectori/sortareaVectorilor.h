@@ -31,7 +31,7 @@ void sortareaPrinSelectie(int v[],int d) {
 }
 
 
-//4 nr{32,56,19,42},d=4                  0    1    2    3
+//{32,56,19,42},d=4                     0    1    2    3
 //  sortat    i<d-1     v[i]>v[i+1]     32   56   19   42       sortat          i     sortat==false
 //   true     0<3 da     32>56 nu                                true           1           nu
 //            1<3 da     56>19 da       32   19   56   42        false          2           da
@@ -46,7 +46,7 @@ void sortareaPrinSelectie(int v[],int d) {
 void sortatPrinBubbleSort(int v[], int d) {
 
 	bool sortat = true;
-
+	//sdfsdgdegas
 	do{
 		sortat = true;
 
